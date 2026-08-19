@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ari Putra Wibowo | Academic Profile</title>
+
+<style>
+:root {
+    --primary: #0f172a;
+    --secondary: #2563eb;
+    --accent: #3b82f6;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 800;
+    color: var(--primary);
+    font-size: 18px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--secondary);
+}
+
+/* HERO */
+.hero {
+    background:
+        linear-gradient(135deg, #0f172a, #172554);
+    color: white;
+    padding: 100px 24px;
+}
+
+.hero-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    color: #93c5fd;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 700px;
+    font-size: 17px;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background: #3b82f6;
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid #64748b;
+    color: white;
+}
+
+/* PROFILE PHOTO */
+.profile-photo {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: #1e3a8a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    border: 5px solid rgba(255,255,255,.2);
+    color: #bfdbfe;
+    font-size: 80px;
+    font-weight: bold;
+}
+
+/* GENERAL */
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 80px 24px;
+}
+
+.section-title {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+/* STATS */
+.stats {
+    margin-top: -45px;
+    position: relative;
+}
+
+.stats-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(15,23,42,.10);
+    overflow: hidden;
+}
+
+.stat {
+    text-align: center;
+    padding: 28px 15px;
+    border-right: 1px solid var(--border);
+}
+
+.stat:last-child {
+    border-right: none;
+}
+
+.stat-number {
+    font-size: 34px;
+    font-weight: 800;
+    color: var(--secondary);
+}
+
+.stat-label {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ABOUT */
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.about p {
+    color: var(--muted);
+}
+
+/* RESEARCH */
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.research-card {
+    background: white;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: .25s;
+}
+
+.research-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(15,23,42,.08);
+}
+
+.research-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.research-card h3 {
+    margin-bottom: 10px;
+}
+
+.research-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PUBLICATIONS */
+.year-title {
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    color: var(--primary);
+}
+
+.publication {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.publication h3 {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.authors {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.journal {
+    color: var(--secondary);
+    font-size: 14px;
+    margin: 5px 0 15px;
+    font-weight: 600;
+}
+
+.pub-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.pub-btn {
+    text-decoration: none;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.pub-btn:hover {
+    background: #dbeafe;
+}
+
+/* PROFILE LINKS */
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.profile-link {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 14px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* FOOTER */
+footer {
+    background: var(--primary);
+    color: #cbd5e1;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+footer strong {
+    color: white;
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat:nth-child(2) {
+        border-right: none;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .research-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-photo {
+        width: 220px;
+        height: 220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+<div class="nav-container">
+
+<div class="logo">
+ARI PUTRA WIBOWO
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#profile">Profile</a></li>
+<li><a href="#research">Research</a></li>
+<li><a href="#publications">Publications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</div>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+<div class="hero-container">
+
+<div>
+
+<h1>Ari Putra<br>Wibowo</h1>
+
+<h2>Academic Profile & Publication Portfolio</h2>
+
+<p>
+Information Technology · UI/UX · Data Analytics ·
+Artificial Intelligence · Internet of Things · Digital Transformation
+</p>
+
+<div class="hero-buttons">
+
+<a class="btn btn-primary"
+href="#publications">
+View Publications
+</a>
+
+<a class="btn btn-outline"
+href="https://scholar.google.com/citations?hl=id&user=XcBzVBQAAAAJ"
+target="_blank">
+Google Scholar
+</a>
+
+</div>
+
+</div>
+
+
+<div class="profile-photo">
+APW
+</div>
+
+</div>
+
+</section>
+
+
+<!-- STATS -->
+<section class="stats">
+
+<div class="stats-grid">
+
+<div class="stat">
+<div class="stat-number">19</div>
+<div class="stat-label">Publications</div>
+</div>
+
+<div class="stat">
+<div class="stat-number">5</div>
+<div class="stat-label">Publications 2026</div>
+</div>
+
+<div class="stat">
+<div class="stat-number">10</div>
+<div class="stat-label">Publications 2025</div>
+</div>
+
+<div class="stat">
+<div class="stat-number">4</div>
+<div class="stat-label">Publications 2024</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROFILE -->
+<section class="container" id="profile">
+
+<div class="about">
+
+<div>
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+Ari Putra Wibowo is an academic and researcher in
+Information Technology with research interests covering
+user interface and user experience, data analytics,
+artificial intelligence, Internet of Things, digital
+transformation, and educational technology.
+</p>
+
+<br>
+
+<p>
+His publication activities include research and community
+engagement projects focused on applying information
+technology to practical challenges in education, business,
+public services, and community development.
+</p>
+
+</div>
+
+
+<div>
+
+<h2 class="section-title">Research Interests</h2>
+
+<p>
+• UI/UX & Usability<br>
+• Information Systems<br>
+• Data Analytics<br>
+• Artificial Intelligence<br>
+• Internet of Things<br>
+• Digital Transformation<br>
+• Educational Technology
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- RESEARCH -->
+<section class="container" id="research">
+
+<h2 class="section-title">
+Research Areas
+</h2>
+
+<p class="section-description">
+Selected research themes based on publication topics.
+</p>
+
+
+<div class="research-grid">
+
+<div class="research-card">
+<div class="research-icon">🎨</div>
+<h3>UI/UX & Usability</h3>
+<p>
+User interface design, user experience,
+usability testing, and Design Thinking.
+</p>
+</div>
+
+
+<div class="research-card">
+<div class="research-icon">🤖</div>
+<h3>Artificial Intelligence</h3>
+<p>
+Machine learning, sentiment analysis,
+emotion detection, and intelligent systems.
+</p>
+</div>
+
+
+<div class="research-card">
+<div class="research-icon">📊</div>
+<h3>Data Analytics</h3>
+<p>
+Data visualization, business intelligence,
+clustering, dashboards, and decision support.
+</p>
+</div>
+
+
+<div class="research-card">
+<div class="research-icon">🌐</div>
+<h3>IoT & Digitalization</h3>
+<p>
+Internet of Things, digital transformation,
+and technology adoption.
+</p>
+</div>
+
+
+<div class="research-card">
+<div class="research-icon">🎓</div>
+<h3>Educational Technology</h3>
+<p>
+Digital learning media, teacher training,
+and educational technology.
+</p>
+</div>
+
+
+<div class="research-card">
+<div class="research-icon">💡</div>
+<h3>Information Systems</h3>
+<p>
+Information systems development and
+technology-based problem solving.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PUBLICATIONS -->
+<section class="container" id="publications">
+
+<h2 class="section-title">
+Publications
+</h2>
+
+<p class="section-description">
+Selected academic publications and research outputs.
+</p>
+
+
+<!-- 2026 -->
+
+<h3 class="year-title">2026 — 5 Publications</h3>
+
+
+<div class="publication">
+
+<h3>
+Evaluasi Usability Desain Website Global Skills Training
+Center Menggunakan Maze Design dan User Experience Questionnaire
+</h3>
+
+<div class="authors">
+AP Wibowo · D Sugianti · KH Aulia
+</div>
+
+<div class="journal">
+LogicLink · 2026
+</div>
+
+<div class="pub-buttons">
+
+<a class="pub-btn"
+href="https://e-journal.uingusdur.ac.id/logiclink/article/view/15495"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+<a class="pub-btn"
+href="https://e-journal.uingusdur.ac.id/logiclink/article/download/15495/4037"
+target="_blank">
+PDF
+</a>
+
+</div>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Perancangan Infrastruktur Jaringan Client–Server Menggunakan
+Cisco Packet Tracer sebagai Media Simulasi pada Laboratorium
+Komputer SMK Diponegoro
+</h3>
+
+<div class="authors">
+V Zulfathan · AP Wibowo
+</div>
+
+<div class="journal">
+Jurnal Desain Dan Analisis · 2026
+</div>
+
+<div class="pub-buttons">
+
+<a class="pub-btn"
+href="https://journal.aptikomkepri.org/index.php/JDDAT/article/view/109"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+<a class="pub-btn"
+href="https://journal.aptikomkepri.org/index.php/JDDAT/article/download/109/79"
+target="_blank">
+PDF
+</a>
+
+</div>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Pemberdayaan Karang Taruna melalui Peningkatan Keterampilan
+Teknologi Berbasis Internet of Things (IoT) di Kelurahan Gamer
+Kota Pekalongan
+</h3>
+
+<div class="authors">
+AP Wibowo
+</div>
+
+<div class="journal">
+Journal Inovasi Pengabdian Masyarakat · 2026
+</div>
+
+<div class="pub-buttons">
+
+<a class="pub-btn"
+href="https://journal.inovatif.co.id/index.php/jipmas/article/view/340"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+<a class="pub-btn"
+href="https://journal.inovatif.co.id/index.php/jipmas/article/download/340/185"
+target="_blank">
+PDF
+</a>
+
+</div>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Sentiment Analysis of Haylou Brand Bluetooth Earbuds Product
+Reviews on Marketplace Using Naive Bayes Algorithm
+</h3>
+
+<div class="authors">
+AM Yodha · AP Wibowo
+</div>
+
+<div class="journal">
+Journal of Artificial Intelligence and … · 2026
+</div>
+
+<div class="pub-buttons">
+
+<a class="pub-btn"
+href="https://e-jurnal.pnl.ac.id/JAISE/article/view/9489"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+<a class="pub-btn"
+href="https://e-jurnal.pnl.ac.id/JAISE/article/download/9489/6242"
+target="_blank">
+PDF
+</a>
+
+</div>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Pelatihan Produksi Konten Pembelajaran Kreatif untuk Guru PAUD
+HIMPAUDI Kecamatan Kedungwuni
+</h3>
+
+<div class="authors">
+AP Wibowo · D Sugianti · et al.
+</div>
+
+<div class="journal">
+Jurnal Kabar … · 2026
+</div>
+
+<div class="pub-buttons">
+
+<a class="pub-btn"
+href="https://jurnal.itbsemarang.ac.id/index.php/JKB/article/view/4122"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+<a class="pub-btn"
+href="https://jurnal.itbsemarang.ac.id/index.php/JKB/article/download/4122/4063"
+target="_blank">
+PDF
+</a>
+
+</div>
+
+</div>
+
+
+<!-- 2025 -->
+
+<h3 class="year-title">2025 — 10 Publications</h3>
+
+
+<div class="publication">
+
+<h3>
+Business Intelligence untuk Perencanaan Strategi Pemasaran
+pada UMKM Sarung dengan Manajemen Dashboard
+</h3>
+
+<div class="authors">
+W Setianto · D Sugianti · AP Wibowo · et al.
+</div>
+
+<div class="journal">
+METHOMIKA · 2025 · 2 citations
+</div>
+
+<a class="pub-btn"
+href="https://ejurnal.methodist.ac.id/index.php/methomika/article/view/4432"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Smart Angkringan: Perancangan UI/UX Sistem Pemesanan Mandiri
+Pada Angkringan Ojo Kuwatir
+</h3>
+
+<div class="authors">
+ND Shidiq · AP Wibowo
+</div>
+
+<div class="journal">
+J-SIKA · 2025 · 2 citations
+</div>
+
+<a class="pub-btn"
+href="https://ejournal.unibba.ac.id/index.php/j-sika/article/view/1675"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Penguatan Kapasitas Karang Taruna Baru melalui Pelatihan
+Kelembagaan, Perencanaan Program, dan Literasi Digital
+di Desa Purworejo Kabupaten Pekalongan
+</h3>
+
+<div class="authors">
+WA Sunarjo · A Ilmiani · AP Wibowo · et al.
+</div>
+
+<div class="journal">
+Jurnal Mandala … · 2025 · 1 citation
+</div>
+
+<a class="pub-btn"
+href="https://jurnal-pharmaconmw.com/jmpm/index.php/jmpm/article/view/760"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Perancangan UI/UX Aplikasi Pengajuan Bantuan pada Dinas Sosial
+Menggunakan Metode Design Thinking
+</h3>
+
+<div class="authors">
+S Sherliana · P Sulistyorini · et al.
+</div>
+
+<div class="journal">
+Jurnal Teknik Informasi … · 2025 · 1 citation
+</div>
+
+<a class="pub-btn"
+href="https://jurnal.murnisadar.ac.id/index.php?journal=Tekinkom&page=article&op=view&path%5B%5D=2445"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Sistem Pendukung Keputusan dengan Metode Simple Additive
+Weighting (SAW) pada Lookmanstore.id
+</h3>
+
+<div class="authors">
+AS Darmawan · AP Wibowo · et al.
+</div>
+
+<div class="journal">
+IC Tech · 2025 · 1 citation
+</div>
+
+<a class="pub-btn"
+href="https://ejournal.stmik-wp.ac.id/index.php/ictech/article/view/353"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Pengembangan Algoritma Deteksi Emosi Melalui Analisis Suara
+untuk Aplikasi Konseling Digital
+</h3>
+
+<div class="authors">
+AP Wibowo
+</div>
+
+<div class="journal">
+Journal of New Trends in Sciences · 2025
+</div>
+
+<a class="pub-btn"
+href="https://jurnal.aksaraglobal.co.id/index.php/jnts/article/view/792"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Pengembangan Media Pembelajaran Berbasis Animasi Menggunakan
+Sparkol VideoScribe untuk Pengenalan Rambu Lalu Lintas
+</h3>
+
+<div class="authors">
+AP Wibowo · AS Darmawan · W Setianto · et al.
+</div>
+
+<div class="journal">
+IC Tech · 2025 · 1 citation
+</div>
+
+<a class="pub-btn"
+href="https://ejournal.iwima.ac.id/index.php/ictech/article/view/329"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Cross Selling Untuk Promosi Produk Dengan Metode Apriori
+di Toko Sapphira Cake N Dessert Kabupaten Batang
+</h3>
+
+<div class="authors">
+KF Khasena · AP Wibowo · et al.
+</div>
+
+<div class="journal">
+Jutisi · 2025
+</div>
+
+<a class="pub-btn"
+href="https://ojs.stmik-banjarbaru.ac.id/index.php/jutisi/article/view/3309"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Memanfaatkan Google Form untuk Pelaporan Data Siswa PAUD
+di Lingkungan HIMPAUDI Kabupaten Batang
+</h3>
+
+<div class="authors">
+HW Hapsoro · AP Wibowo
+</div>
+
+<div class="journal">
+Bestikom · 2025
+</div>
+
+<a class="pub-btn"
+href="https://ejournal.iwima.ac.id/index.php/bestikom/article/view/360"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Digitalisasi Pariwisata Petungkriyono bagi Karang Taruna
+Kecamatan Petungkriyono
+</h3>
+
+<div class="authors">
+AS Darmawan · AP Wibowo · et al.
+</div>
+
+<div class="journal">
+Bestikom · 2025
+</div>
+
+<a class="pub-btn"
+href="https://ejournal.stmik-wp.ac.id/index.php/bestikom/article/view/340"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<!-- 2024 -->
+
+<h3 class="year-title">2024 — 4 Publications</h3>
+
+
+<div class="publication">
+
+<h3>
+Visualisasi Data Penjualan Lookmanstore.id Menggunakan
+Looker Studio
+</h3>
+
+<div class="authors">
+AP Wibowo · AS Darmawan
+</div>
+
+<div class="journal">
+IC Tech: Majalah Ilmiah · 2024 · 5 citations
+</div>
+
+<a class="pub-btn"
+href="https://ejournal.iwima.ac.id/index.php/ictech/article/view/305"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Pengembangan Desain Antarmuka Sistem Informasi Keuangan
+Kas RT Berbasis Mobile dengan Metode Design Thinking
+</h3>
+
+<div class="authors">
+AP Wibowo · AS Dharmawan · et al.
+</div>
+
+<div class="journal">
+LogicLink · 2024 · 3 citations
+</div>
+
+<a class="pub-btn"
+href="https://e-journal.uingusdur.ac.id/logiclink/article/view/8500"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Implementasi Clusterisasi untuk Pengelompokkan Gaya Belajar
+Mahasiswa dengan Metode K-Modes
+</h3>
+
+<div class="authors">
+MF Kurniawan · D Sugianti · et al.
+</div>
+
+<div class="journal">
+METHOMIKA · 2024 · 2 citations
+</div>
+
+<a class="pub-btn"
+href="https://ejurnal.methodist.ac.id/index.php/methomika/article/view/2543"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+
+<div class="publication">
+
+<h3>
+Pengenalan Bootstrap Untuk Membangun Website Sederhana
+Bagi Siswa SMK Maarif NU Doro
+</h3>
+
+<div class="authors">
+AP Wibowo
+</div>
+
+<div class="journal">
+Jurnal Pengabdian Kepada Masyarakat · 2024
+</div>
+
+<a class="pub-btn"
+href="https://itbsemarang.ac.id/sijies/index.php/abdimas/article/view/354"
+target="_blank">
+VIEW ARTICLE
+</a>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="container" id="contact">
+
+<h2 class="section-title">
+Academic Profiles
+</h2>
+
+<p class="section-description">
+Find more information about publications and academic activities.
+</p>
+
+<div class="profile-links">
+
+<a class="profile-link"
+href="https://scholar.google.com/citations?hl=id&user=XcBzVBQAAAAJ"
+target="_blank">
+Google Scholar
+</a>
+
+<a class="profile-link"
+href="#"
+target="_blank">
+ORCID
+</a>
+
+<a class="profile-link"
+href="#"
+target="_blank">
+SINTA
+</a>
+
+<a class="profile-link"
+href="#"
+target="_blank">
+LinkedIn
+</a>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+<strong>Ari Putra Wibowo</strong>
+</p>
+
+<p>
+Academic Profile & Publication Portfolio
+</p>
+
+<p style="margin-top:10px;font-size:13px;">
+© 2026 Ari Putra Wibowo
+</p>
+
+</footer>
+
+
+</body>
+</html>
